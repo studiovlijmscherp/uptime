@@ -13,7 +13,7 @@
     "time": 1460,
     "timeDay": 1394,
     "timeWeek": 1135,
-    "timeMonth": 1239,
+    "timeMonth": 1249,
     "timeYear": 1414,
     "dailyMinutesDown": {
       "2026-08-01": 178,
@@ -55,19 +55,18 @@
     "url": "https://moodstudios.nl",
     "icon": "https://icons.duckduckgo.com/ip3/moodstudios.nl.ico",
     "slug": "moodstudios",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "89.32%",
     "uptimeMonth": "97.12%",
     "uptimeYear": "97.48%",
-    "time": 1098,
+    "time": 1097,
     "timeDay": 918,
     "timeWeek": 1080,
-    "timeMonth": 1001,
-    "timeYear": 1052,
+    "timeMonth": 1016,
+    "timeYear": 1051,
     "dailyMinutesDown": {
-      "2026-04-20": 17,
       "2026-04-21": 169,
       "2026-04-22": 253,
       "2026-04-23": 235,
@@ -134,7 +133,8 @@
       "2026-12-17": 84,
       "2026-12-20": 359,
       "2026-12-21": 624,
-      "2026-12-23": 94
+      "2026-12-23": 94,
+      "2026-12-25": 0
     }
   },
   {
@@ -151,8 +151,8 @@
     "time": 1125,
     "timeDay": 1006,
     "timeWeek": 959,
-    "timeMonth": 1083,
-    "timeYear": 1102,
+    "timeMonth": 1094,
+    "timeYear": 1103,
     "dailyMinutesDown": {
       "2026-10-21": 240
     }
@@ -171,7 +171,7 @@
     "time": 1034,
     "timeDay": 1248,
     "timeWeek": 1212,
-    "timeMonth": 1097,
+    "timeMonth": 1105,
     "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-10-21": 235
@@ -191,7 +191,7 @@
     "time": 1059,
     "timeDay": 1014,
     "timeWeek": 931,
-    "timeMonth": 1419,
+    "timeMonth": 1441,
     "timeYear": 980,
     "dailyMinutesDown": {
       "2025-12-31": 29,
@@ -208,19 +208,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/wat.verzameldwerk.com.ico",
     "slug": "bluekens-emailwall-n8-n",
     "status": "down",
-    "uptime": "98.00%",
+    "uptime": "97.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "90.21%",
+    "uptimeYear": "89.98%",
     "time": 538,
     "timeDay": 396,
     "timeWeek": 361,
-    "timeMonth": 349,
-    "timeYear": 526,
+    "timeMonth": 352,
+    "timeYear": 527,
     "dailyMinutesDown": {
       "2026-10-21": 226,
-      "2026-12-25": 209,
+      "2026-12-25": 1406,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
